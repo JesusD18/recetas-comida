@@ -1,0 +1,104 @@
+/* Paleta de colores verdes */
+:root {
+    --color-primary: #2E7D32;
+    --color-secondary: #4CAF50;
+    --color-accent: #81C784;
+    --color-light: #E8F5E9;
+    --color-dark: #1B5E20;
+}
+
+/* Estilos del navbar */
+.navbar-custom {
+    background-color: var(--color-primary) !important;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.navbar-custom .navbar-brand,
+.navbar-custom .nav-link {
+    color: white !important;
+}
+
+.navbar-custom .nav-link:hover {
+    color: var(--color-light) !important;
+    transform: translateY(-1px);
+    transition: all 0.3s ease;
+}
+
+/* Estilos del formulario */
+.card {
+    border: none;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    border-radius: 15px;
+}
+
+.form-select:focus {
+    border-color: var(--color-secondary);
+    box-shadow: 0 0 0 0.25rem rgba(76, 175, 80, 0.25);
+}
+
+/* Estilos del contenido principal */
+main {
+    background-color: var(--color-light);
+    padding: 2rem 0;
+    min-height: calc(100vh - 76px);
+}
+
+h2 {
+    color: var(--color-dark);
+    font-weight: 600;
+}
+
+/* Estilos para las tarjetas de recetas */
+#resultado .card {
+    transition: transform 0.3s ease;
+    border: 1px solid rgba(0,0,0,0.1);
+}
+
+#resultado .card:hover {
+    transform: translateY(-5px);
+}
+
+/* Estilos para el modal */
+.modal-content {
+    border-radius: 15px;
+}
+
+.modal-header {
+    background-color: var(--color-primary);
+    color: white;
+}
+
+.modal-header .btn-close {
+    filter: brightness(0) invert(1);
+}
+
+/* Estilos para el toast */
+.toast {
+    border-radius: 10px;
+}
+
+.toast-header {
+    background-color: var(--color-primary) !important;
+}
+
+/* Botones personalizados */
+.btn-primary {
+    background-color: var(--color-primary) !important;
+    border-color: var(--color-primary) !important;
+}
+
+.btn-primary:hover {
+    background-color: var(--color-dark) !important;
+    border-color: var(--color-dark) !important;
+}
+
+/* Estilos para dispositivos móviles */
+@media (max-width: 768px) {
+    .navbar-custom {
+        padding: 1rem;
+    }
+    
+    main {
+        padding: 1rem;
+    }
+}
